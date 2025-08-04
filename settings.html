@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>nuffScrollin</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./popup.css"/>
+  <script src="settings.js"></script>
+</head>
+<body class="bg-zinc-800 text-gray-800">
+  <div class="container mx-auto px-4">
+    <div class="heading-container" style="width: 250px;align-items: center;margin-left: -20px;">
+        <a href="./popup.html">
+          <svg class="w-8 h-8 text-white dark:text-white transform transition-transform duration-300 hover:scale-110 " style="margin-top: 10px;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/>
+          </svg>  
+        </a>
+        
+          
+ <h1 class="text-2xl font-bold gradient-text" style="margin-top: 20px;">Selected Pop-Ups</h1>
+    </div>
+   
+    <div  class="option-container">
+     <label for="quotes" class="option-label" aria-selected="false">Quotes</label>
+    <div class="toggle-switch">
+      <input class="toggle-input" id="quotes" type="checkbox">
+      <label class="toggle-label" for="quotes"></label>
+    </div> 
+    </div>
+    <div  class="option-container">
+      <label for="postureReminders" class="option-label " aria-selected="false">Posture Reminders</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="postureReminders" type="checkbox">
+       <label class="toggle-label" for="postureReminders"></label>
+     </div> 
+     </div>
+     <div  class="option-container">
+      <label for="waterReminders" class="option-label " aria-selected="false">Water Reminders</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="waterReminders" type="checkbox">
+       <label class="toggle-label" for="waterReminders"></label>
+     </div> 
+     </div>
+     <div  class="option-container">
+      <label for="news" class="option-label" style="color:#4b5563" aria-selected="false">News</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="news" type="checkbox" disabled>
+       <label class="toggle-label" for="news"></label>
+     </div> 
+     </div>
+     <div  class="option-container">
+      <label for="memes" class="option-label" style="color:#4b5563" aria-selected="false">Memes or Humor</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="memes" type="checkbox" disabled>
+       <label class="toggle-label" for="memes"></label>
+     </div> 
+     </div>
+     <div  class="option-container">
+      <label for="fitness" class="option-label" style="color:#4b5563" aria-selected="false">Mini Fitness Prompts</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="fitness" type="checkbox" disabled>
+       <label class="toggle-label" for="fitness"></label>
+     </div> 
+     </div>
+     <div  class="option-container">
+      <label for="reflection" class="option-label" style="color:#4b5563" aria-selected="false">Self-Reflection Prompts</label>
+     <div class="toggle-switch">
+       <input class="toggle-input" id="reflection" type="checkbox" disabled>
+       <label class="toggle-label" for="reflection"></label>
+     </div> 
+     </div>
+     <h1 class="text-2xl font-bold gradient-text" style="margin-top: 20px;">Popup Interval</h1>
+     <div class="flex items-center space-x-4 option-container">
+        <label for="quantity" class="option-label">Select minute/s</label>
+        <div class="relative" >
+          <input
+            type="number"
+            id="quantity"
+            name="quantity"
+            class="w-20 h-10 px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all ease-in-out"
+          />
+          <div class="absolute top-1 right-2 text-gray-500">
+            <!-- <button class="p-1" onclick="increment()">▲</button>
+            <button class="p-1" onclick="decrement()">▼</button> -->
+          </div>
+        </div>   
+      </div>
+      <!-- <button class="instagram-button">Save</button> -->
+
+
+      
+  </div>
+</body>
+ <script src="popup.js">
+  </script>
+</html>

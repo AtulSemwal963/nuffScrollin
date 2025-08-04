@@ -1,0 +1,171 @@
+body {
+    font-family: 'Raleway', sans-serif;
+    padding: 10px;
+    background-color: #27272a;
+    width: 400px;
+  }
+
+  .heading-container{
+    display: flex;
+    flex-flow: row wrap;
+    width: 350px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .gradient-text {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .stat-container {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .stat {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 50%;
+    border-radius: 12px;
+    padding: 10px;
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .stat:hover {
+    transform: scale(1.05);
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .stat-label {
+    font-size: 1rem;
+    margin-top: 4px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .option-container{
+    display: flex;
+    flex-flow: row wrap;
+    width: 350px;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .option-label{
+    display: inline-block;
+    font-size: 1.2rem;
+    margin-top: 4px;
+    font-weight: 400;
+    color: white;
+  }
+  /* From Uiverse.io by ClawHack1 */ 
+/* Genel stil */
+.toggle-switch {
+position: relative;
+display: inline-block;
+width: 40px;
+height: 24px;
+margin: 10px;
+}
+
+/* Giriş stil */
+.toggle-switch .toggle-input {
+display: none;
+}
+
+/* Anahtarın stilinin etrafındaki etiketin stil */
+.toggle-switch .toggle-label {
+position: absolute;
+top: 0;
+left: 0;
+width: 40px;
+height: 24px;
+background-color: #36363a;
+border-radius: 34px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+/* Anahtarın yuvarlak kısmının stil */
+.toggle-switch .toggle-label::before {
+content: "";
+position: absolute;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+top: 2px;
+left: 2px;
+background-color: #fff;
+box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.3);
+transition: transform 0.3s;
+}
+
+/* Anahtarın etkin hale gelmesindeki stil değişiklikleri */
+.toggle-switch .toggle-input:checked + .toggle-label {
+  background-color: rgb(42, 42, 156); /* Color for "on" state */
+}
+
+.toggle-switch .toggle-input:checked + .toggle-label::before {
+  transform: translateX(16px); /* Move the toggle knob */
+}
+
+/* Light tema */
+.toggle-switch.light .toggle-label {
+background-color: #BEBEBE;
+}
+
+.toggle-switch.light .toggle-input:checked + .toggle-label {
+background-color: #9B9B9B;
+}
+
+.toggle-switch.light .toggle-input:checked + .toggle-label::before {
+transform: translateX(6px);
+}
+
+/* Dark tema */
+.toggle-switch.dark .toggle-label {
+background-color: #4B4B4B;
+}
+
+.toggle-switch.dark .toggle-input:checked + .toggle-label {
+background-color: #717171;
+}
+
+.toggle-switch.dark .toggle-input:checked + .toggle-label::before {
+  transform: translateX(16px);
+}
+
+.instagram-button {
+  display: flex;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  background-size: 200% 200%;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-position 0.5s, transform 0.2s;
+  font-family:"Raleway";
+  justify-self: center;
+  margin-top: 5%;
+}
+
+.instagram-button:hover {
+  background-position: right;
+  transform: scale(1.05);
+}
+
+.instagram-button:active {
+  transform: scale(0.95);
+}
